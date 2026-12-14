@@ -12,6 +12,8 @@ Później ten sam system został również zaimplementowany w języku Python z w
 
 # 📸 Zrzuty ekranu
 
+Uwaga!!! Zrzuty ekranu głównie ukazują layout strony. Planowane jest poprawienie szaty granicznej za pomocą frontendu np. Bootstrap
+
 ## Strona główna
 
 ![Strona główna](screenshots/home.png)
