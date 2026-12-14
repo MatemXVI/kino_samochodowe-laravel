@@ -14,11 +14,7 @@ Później ten sam system został również zaimplementowany w języku Python z w
 
 ## Strona główna
 
-![Strona główna](screenshots/home.PNG)
-
-## Repertuar
-
-![Repertuar](screenshots/repertuar.png)
+![Strona główna](screenshots/home.png)
 
 ## Informacje o filmie
 
@@ -32,9 +28,13 @@ Później ten sam system został również zaimplementowany w języku Python z w
 
 ![Bilet](screenshots/ticket.png)
 
-## Panel administratora
+## Lista seansów
 
-![Panel administratora](screenshots/admin.png)
+![Lista seansów](screenshots/list.png)
+
+## Rejestracja
+
+![Lista seansów](screenshots/register.png)
 
 ---
 
