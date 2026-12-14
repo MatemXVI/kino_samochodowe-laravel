@@ -14,7 +14,7 @@ Później ten sam system został również zaimplementowany w języku Python z w
 
 ## Strona główna
 
-![Strona główna](screenshots/home.png)
+![Strona główna](screenshots/home.PNG)
 
 ## Repertuar
 
